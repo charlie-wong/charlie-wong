@@ -32,8 +32,9 @@
 
 
 
-<!-- BADGE START --><!-- update timestamp: 2026-11-28 -->
-[visitors-counter]: https://img.shields.io/badge/visitors-267%2f29-orange?style=plastic
+
+<!-- BADGE START --><!-- update timestamp: 2026-12-05 -->
+[visitors-counter]: https://img.shields.io/badge/visitors-268%2f29-orange?style=plastic
 <!-- BADGE ENDED -->
 
 <!-- 徽标 badges -->

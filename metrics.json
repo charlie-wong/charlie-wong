@@ -1,5 +1,5 @@
 {
-  "visitor": 267,
+  "visitor": 268,
   "uniques": 29,
   "history": [
     {
@@ -114,6 +114,11 @@
     },
     {
       "date": "2026-11-16",
+      "counter": 1,
+      "uniques": 1
+    },
+    {
+      "date": "2026-12-04",
       "counter": 1,
       "uniques": 1
     }
